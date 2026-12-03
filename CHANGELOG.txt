@@ -1,3 +1,21 @@
+[9.8.8]
+[*] Fixed a critical remote code execution vulnerability.
+[*] Prevented tenant administrators from creating superadmin accounts.
+[*] Enforced tenant administrator permissions for file access.
+[*] Restricted public file links to files that have been shared.
+[*] Revoked superadmin sessions on logout and enforced their expiration.
+[*] Preserved the original expiration time when refreshing a session token.
+[*] Fixed stored cross-site scripting in the admin log viewer.
+[*] Fixed cross-site scripting issues identified in the Aurora security assessment.
+[*] Blocked direct web access to the /dev and /modules directories.
+[*] Optimized contact autocomplete and address book lookups.
+[*] Restored the ability for tenant administrators to create users in their tenant.
+[*] Kept tenant administrators signed in after changing another user’s password.
+[*] Restored previews, downloads, and thumbnails for files inside ZIP archives.
+[*] Stopped local files from opening in a new tab when dropped into Favorites or Trash.
+[*] Fixed a misleading quota error when attempting to upload directly to Favorites.
+[*] Various improvements.
+
 [9.8.7]
 [+] Mobile: mail login form migrated to the new Vue.js UI.
 [+] Mobile: added read/unread buttons.
