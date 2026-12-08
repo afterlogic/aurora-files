@@ -14,6 +14,7 @@
 [*] Restored previews, downloads, and thumbnails for files inside ZIP archives.
 [*] Stopped local files from opening in a new tab when dropped into Favorites or Trash.
 [*] Fixed a misleading quota error when attempting to upload directly to Favorites.
+[*] Raised the minimum required PHP version to 8.2.
 [*] Various improvements.
 
 [9.8.7]
